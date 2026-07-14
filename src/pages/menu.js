@@ -1,6 +1,6 @@
 
 // Chef de Partie - Menu Data
-menuItems = [
+export const menuItems = [
   // -------- STARTERS --------
   {
     id: 1,
@@ -214,4 +214,3 @@ menuItems = [
   }
 ];
 
-export default menuItems;]
