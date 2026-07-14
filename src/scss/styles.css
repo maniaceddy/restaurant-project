@@ -1,0 +1,60 @@
+/* Container layout */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80vh; /* Takes up 80% of screen height */
+  background-color: #f4f4f9;
+}
+
+/* Distribute 50% width to both text and image spaces */
+.hero-text-content, 
+.hero-container {
+  flex: 1;
+  height: 100%;
+}
+
+/* Style the text section padding */
+.hero-text-content {
+  padding: 40px;
+  background-color: antiquewhite;
+}
+
+/* Ensure the image container covers its designated space */
+.hero-container {
+  position: relative;
+  overflow: hidden;
+}
+
+/* The magic properties to handle the physical image */
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Crops image cleanly without stretching */
+  object-position: center; /* Centers the focus of your crop */
+}
+
+/* Responsive design for smaller screens/mobile */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column; /* Stacks text on top of image */
+  }
+  
+  .hero-container {
+    width: 100%;
+    height: 300px; /* Gives image fixed height on mobile */
+  }
+}
+
+/* for the intro section */
+.intro, .our-story {
+    margin-top: 1rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+/* .our-story {
+    margin-top: 1rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+} */

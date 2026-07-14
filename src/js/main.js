@@ -1,0 +1,10 @@
+// Import our custom CSS
+import '../scss/styles.scss'
+
+// Import all of Bootstrap’s JS
+import * as bootstrap from 'bootstrap'
+
+// avocado bg image
+// import avocadoBg from '../img/avocado-background.jpg';
+
+// document.getElementById('hero-img').src = avocadoBg;
