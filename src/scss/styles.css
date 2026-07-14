@@ -120,5 +120,54 @@
 .menu-btn-wrapper {
     display: flex;
     justify-content: center;
-    margin-top: 2rem;
+    margin: 1rem;
+}
+
+/* CONTACT ADDRESS */
+.modern-address {
+  font-style: normal; /* Removes default browser italics */
+  max-width: 320px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.brand-name {
+  color: #111827;
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.address-line {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.contact-divider {
+  height: 1px;
+  background: linear-gradient(to right, #3b82f6, transparent);
+  margin: 12px 0;
+}
+
+.address-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.address-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* footer details */
+.footer {
+    padding-bottom: 1.5rem;
 }

@@ -15,36 +15,36 @@ function renderMenu() {
     `
 
     let table = `
-        <table class=""table table-container table-hover>
-            ${headings}
+        <table class="table table-container table-hover">
+            <tbody>${headings}
     `
     let newMenu = menuItems.filter(item => item.category === 'Starters')
 
     newMenu.forEach((item) => {
 
         table += `
-            <tbody>
+            
                 <tr>
                     <td class="table-primary">${item.name}</td>
                     <td class="table-primary">${item.description}</td>
                     <td class="table-primary">${formatPrice(item.price)}</td>
                 </tr>
-            </tbody>
+            
         `
     })
     
-    table += `</table>`
+    table += `</tbody></table>`
 
-    
-    document.querySelector('#menu-item').innerHTML = `
+    const menuBtn = `
         <div class="menu-btn-wrapper">
             <a href="#" class="menu-button" id="view-menu">
                 <span>View Full Menu</span>
             </a>
         </div>
-    `
 
-    console.log(newMenu) 
+    `
+    document.querySelector('#menu-item').innerHTML = table + menuBtn
+
 }
 
 export default renderMenu()
