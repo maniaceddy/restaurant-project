@@ -3,7 +3,7 @@ import formatPrice from "../utils/formatPrice.js"
 
 
 function renderMenu() {
-
+    
     let headings = `
             <thead>
                 <tr>
@@ -35,14 +35,15 @@ function renderMenu() {
     
     table += `</tbody></table>`
 
+        // menu button
     const menuBtn = `
-        <div class="menu-btn-wrapper">
-            <a href="#" class="menu-button" id="view-menu">
-                <span>View Full Menu</span>
-            </a>
-        </div>
-
+                    <div class="menu-btn-wrapper">
+                        <a href="#" class="menu-button" id="view-menu">
+                            <span>View Full Menu</span>
+                        </a>
+                    </div>
     `
+
     document.querySelector('#menu-item').innerHTML = table + menuBtn
 
 }
