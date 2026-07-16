@@ -8,7 +8,7 @@ import renderMenu from '../pages/menu_data.js'
 // renderMenu()
 
 import { bookNow } from '../pages/select_menu2.js'
-import { selectOptions, selectFood, selectElement, matchingDishes } from '../pages/select_menu2.js'
+import { selectOptions, selectFood, selectElement } from '../pages/select_menu2.js'
 
 // avocado bg image
 // import avocadoBg from '../img/avocado-background.jpg';

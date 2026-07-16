@@ -18,30 +18,65 @@ export function selectOptions() {
 
     let menues = `
         <select class="form-select form-select-lg mb-3 select-category" id="category-option" aria-label="Categories">    
+            <option value='' class="options-class">Select category</option>
+
         `
             
         uniqueCategory.forEach(category => {
+            let trimmed = category.trim()
             menues += `
-            <option value=${category} class="category-class">${category}</option>
+            <option value=${category.trim()} class="options-class">${category}</option>
             `
         })
         
     menues += `</select>`
 
+    
     document.querySelector('.options').innerHTML = menues
-
+    
 }
 
 selectOptions()
-// given a category return matching dishes
-export function matchingDishes() {
-    const categorySelect = document.querySelectorAll('.category-class')
-    // const selectedCategory = categorySelect.value
-    
-    if(categorySelect.value === 'Starters') {
-        console.log(categorySelect)
 
-    }
+
+// given a category return matching dishes
+export function handleCategoryChange() {
+    // let newDishes = []
+    document.querySelector('.select-category')
+        .addEventListener('change', (e) => {     
+               
+            const selectedCategory = e.target.value
+
+            let newDishes = menuItems.filter(item => item.category === selectedCategory)
+           
+            // console.log(newDishes)
+            matchingDishes(newDishes)
+        })
+        
 }
 
-matchingDishes()
+handleCategoryChange()
+
+// html for dishes options
+function matchingDishes(newDishes) {
+    let menues = `
+        <select class="form-select form-select-lg mb-3 select-dish" id="dish-option" aria-label="Categories">    
+            <option value='' class="options-class">Select dish</option>
+
+        `
+       
+        newDishes.forEach(dish => {
+            
+            menues += `
+            <option value=${dish.id} class="options-class">${dish.name}</option>
+            `
+        })
+        
+    menues += `</select>`
+
+    // console.log(menues)
+    
+    document.querySelector('.dishes').innerHTML = menues
+}
+
+// matchingDishes()
