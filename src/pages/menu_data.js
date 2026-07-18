@@ -15,7 +15,7 @@ function renderMenu() {
     `
 
     let table = `
-        <table class="table table-container table-hover">
+        <table class="table table-hover">
             <tbody>${headings}
     `
     let newMenu = menuItems.filter(item => item.category === 'Starters')

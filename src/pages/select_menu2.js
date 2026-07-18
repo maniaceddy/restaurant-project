@@ -12,8 +12,7 @@ export const bookNow = document.querySelector('#book-now')
 
 
 // filtered category array
-let uniqueCategory = [...new Set(menuItems.map(item => item.category))]
-
+export let uniqueCategory = [...new Set(menuItems.map(item => item.category))]
 export function selectOptions() {
 
     let menues = `
@@ -23,9 +22,8 @@ export function selectOptions() {
         `
             
         uniqueCategory.forEach(category => {
-            let trimmed = category.trim()
             menues += `
-            <option value=${category.trim()} class="options-class">${category}</option>
+                <option value="${category}" class="options-class">${category}</option>
             `
         })
         
@@ -33,6 +31,7 @@ export function selectOptions() {
 
     
     document.querySelector('.options').innerHTML = menues
+    handleCategoryChange()
     
 }
 
@@ -41,7 +40,7 @@ selectOptions()
 
 // given a category return matching dishes
 export function handleCategoryChange() {
-    // let newDishes = []
+    
     document.querySelector('.select-category')
         .addEventListener('change', (e) => {     
                
@@ -55,7 +54,7 @@ export function handleCategoryChange() {
         
 }
 
-handleCategoryChange()
+// handleCategoryChange()
 
 // html for dishes options
 function matchingDishes(newDishes) {
@@ -68,7 +67,7 @@ function matchingDishes(newDishes) {
         newDishes.forEach(dish => {
             
             menues += `
-            <option value=${dish.id} class="options-class">${dish.name}</option>
+            <option value="${dish.id}" class="options-class">${dish.name}</option>
             `
         })
         
