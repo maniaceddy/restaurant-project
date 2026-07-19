@@ -1,5 +1,6 @@
 import { menuItems } from "./menu.js"
 import { uniqueCategory } from "./select_menu2.js"
+import { reservation } from "./reservations.js";
 
 function activePage() {
     const navItems = document.querySelectorAll('nav li');
@@ -25,8 +26,9 @@ menu.addEventListener('click', () => {
 
 })
 
-function showCategory() {
-    let header = `
+// header
+const header = function header() {
+    return header = `
         <div class="container my-5">
             <h1 class="text-primary text-center mb-4">Our Menu</h1>
 
@@ -43,6 +45,9 @@ function showCategory() {
             </dl>
         </div>
     `;
+
+}
+function showCategory() {
 
     let html = `<div class="container">`;
 
@@ -106,5 +111,5 @@ function showCategory() {
 
     html += `</div>`;
 
-    document.querySelector(".main").innerHTML = header + html;
+    document.querySelector(".main").innerHTML = header + html + reservation;
 }
