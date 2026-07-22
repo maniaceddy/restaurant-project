@@ -2,13 +2,14 @@ import { menuItems } from "./menu.js"
 import { renderMenu } from "./menu_data.js"
 import { menu } from "./menu_page.js"
 import { selectOptions } from "./select_menu2.js"
+import { showCategory } from "./menu_page.js"
 
 
 export function homePage() {
 
     let html = ''
     html = `
-        <div class="card text-center intro col-m-6">
+        <div class="container card text-center intro">
             <div class="card-header">
                 Welcome to 𝒞hef 𝒟e 𝒫artie!
             </div>
@@ -21,7 +22,7 @@ export function homePage() {
             </div>
         </div>
     
-        <div class="our-story col-m-6">
+        <div class="our-story container">
             <div class="card">
                 <div class="card-header">
                     Our Story...
@@ -42,7 +43,7 @@ export function homePage() {
             </div>
         </div>
     
-        <div class="container col-sm-6">
+        <div class="container">
             <!-- table data -->  
             <div class="card table-card" id="menu-item">
             </div>           
@@ -58,7 +59,7 @@ export function homePage() {
                 <div class="col-sm-6 mb-3 mb-sm-0">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title">Check our available dishes</h5>
+                            <h5 class="card-title">Check available dishes</h5>
                             <p class="card-text">Join us for an evening where every detail is considered — from the first course to the last.</p>
     
                             <!-- FORM FOR CONTACT BOOKING -->
@@ -127,5 +128,16 @@ document.addEventListener('DOMContentLoaded', () => {
         .addEventListener('click', () => {
             homePage()
         })
+
+    document.querySelector('.nav-logo')
+        .addEventListener('click', () => {
+            homePage()
+        })
+
+    document.querySelector('#view-menu')
+        .addEventListener('click', () => {
+                showCategory()
+        })
+
 
 })

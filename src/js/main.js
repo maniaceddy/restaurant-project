@@ -22,3 +22,5 @@ import { menu } from '../pages/menu_page.js'
 import renderMenu from '../pages/menu_data.js'
 // renderMenu()
 
+// contact us page
+import { contactUs } from '../pages/contact.js';

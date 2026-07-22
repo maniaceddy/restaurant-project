@@ -118,4 +118,3 @@ menu.addEventListener('click', () => {
     showCategory()
 })
 
-

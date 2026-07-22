@@ -4,14 +4,14 @@ import { bookings, timesSlots } from "./bookings.js";
     
 export function reservation() {
     return `
-        <div class="row container mx-auto footer">
+        <div class="row container mx-auto footer needs-validation" novalidate>
             <div class="col-lg-6 mx-auto mb-4">
 
                 <div class="card shadow">
 
                     <div class="card-body">
 
-                        <h5 class="card-title">Reserve Your Table</h5>
+                        <h5 class="card-title">Reserve Your Table - <em><small><mark>Make your reservation.</mark></small></em></h5>
 
                         <p class="card-text">
                             Join us for an evening where every detail is considered—
@@ -148,7 +148,6 @@ document.querySelector(".main").addEventListener("click", (e) => {
         //     Date: ${reservationDate.value}, 
         //     Time: ${reservationTime.value}, 
         //     Party size: ${partySize.value}
-            
         //     `
         // )
         
@@ -161,12 +160,13 @@ document.querySelector(".main").addEventListener("click", (e) => {
             bookNow.textContent = 'Booked ✔️'
             bookNow.disabled = true
 
+            // include unique ID for ID at the reserved time
             bookings.push({
-                'Name': customerName.value.trim(), 
-                'Phone': customerPhone.value.trim(), 
-                'Email': customerEmail.value.trim(), 
-                'Date': reservationDate.value, 
-                'Time': reservationTime.value, 
+                'Name': customerName.value.trim(),
+                'Phone': customerPhone.value.trim(),
+                'Email': customerEmail.value.trim(),
+                'Date': reservationDate.value,
+                'Time': reservationTime.value,
                 'Party size': partySize.value
             })
 
@@ -207,6 +207,7 @@ export function timeSlots() {
     
     // populate options for available times
     let timeOptions = `
+                   
                         <label for="reservationTime">Time</label>
                         
                             <select class="form-select reservationTime" id="reservationTime">

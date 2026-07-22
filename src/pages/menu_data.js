@@ -36,7 +36,7 @@ export function renderMenu() {
     
     table += `</tbody></table>`
 
-        // menu button
+        // view menu button
     const menuBtn = `
                     <div class="menu-btn-wrapper">
                         <a href="" class="menu-button" id="view-menu">
@@ -47,10 +47,5 @@ export function renderMenu() {
 
     document.querySelector('#menu-item').innerHTML = table + menuBtn
     
-    document.querySelector('#view-menu')
-        .addEventListener('click', () => {
-                showCategory()
-        })
-
 }
 
