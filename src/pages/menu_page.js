@@ -1,6 +1,6 @@
 import { menuItems } from "./menu.js"
 import { uniqueCategory } from "./select_menu2.js"
-import { reservation } from "./reservations.js";
+import { reservation, timeSlots } from "./reservations.js";
 
 function activePage() {
     const navItems = document.querySelectorAll('nav li');
@@ -17,18 +17,11 @@ function activePage() {
 }
 
 
-export const menu = document.querySelector('.menu')
-menu.addEventListener('click', () => {
-    // console.log('menu btn')
-
-    // const activePage = document.querySelector('')
-    showCategory()
-
-})
+export let menu = document.querySelector('.menu')
 
 // header
-const header = function header() {
-    return header = `
+function header() {
+    return  `
         <div class="container my-5">
             <h1 class="text-primary text-center mb-4">Our Menu</h1>
 
@@ -47,7 +40,8 @@ const header = function header() {
     `;
 
 }
-function showCategory() {
+
+export function showCategory() {
 
     let html = `<div class="container">`;
 
@@ -65,7 +59,7 @@ function showCategory() {
                 <div class="card-body">
 
                     <div class="row g-4">
-        `;
+        `
 
         dishes.forEach(item => {
 
@@ -111,5 +105,17 @@ function showCategory() {
 
     html += `</div>`;
 
-    document.querySelector(".main").innerHTML = header + html + reservation;
+    // insert menu page
+    document.querySelector(".main").innerHTML = header() + html + reservation();
+
+    // insert reservation form
+    timeSlots()
+
 }
+    
+// show menu page on click menu tab
+menu.addEventListener('click', () => {
+    showCategory()
+})
+
+

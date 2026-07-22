@@ -13,6 +13,7 @@ export const bookNow = document.querySelector('#book-now')
 
 // filtered category array
 export let uniqueCategory = [...new Set(menuItems.map(item => item.category))]
+
 export function selectOptions() {
 
     let menues = `
@@ -35,11 +36,11 @@ export function selectOptions() {
     
 }
 
-selectOptions()
+// selectOptions()
 
 
 // given a category return matching dishes
-export function handleCategoryChange() {
+function handleCategoryChange() {
     
     document.querySelector('.select-category')
         .addEventListener('change', (e) => {     
@@ -79,3 +80,4 @@ function matchingDishes(newDishes) {
 }
 
 // matchingDishes()
+// selectOptions()

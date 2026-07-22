@@ -258,3 +258,8 @@
 .menu-items {
   background-color: primary;
 }
+
+/* alert for confirming reservation */
+.hidden {
+  display: none;
+}

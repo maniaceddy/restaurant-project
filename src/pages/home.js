@@ -1,11 +1,14 @@
 import { menuItems } from "./menu.js"
+import { renderMenu } from "./menu_data.js"
+import { menu } from "./menu_page.js"
+import { selectOptions } from "./select_menu2.js"
 
 
 export function homePage() {
 
     let html = ''
     html = `
-        <div class="card text-center intro">
+        <div class="card text-center intro col-m-6">
             <div class="card-header">
                 Welcome to 𝒞hef 𝒟e 𝒫artie!
             </div>
@@ -18,7 +21,7 @@ export function homePage() {
             </div>
         </div>
     
-        <div class="our-story">
+        <div class="our-story col-m-6">
             <div class="card">
                 <div class="card-header">
                     Our Story...
@@ -39,11 +42,10 @@ export function homePage() {
             </div>
         </div>
     
-        <div class="card table-card container" id="menu-item">
-            
-            <!-- table data -->
-
-             
+        <div class="container col-sm-6">
+            <!-- table data -->  
+            <div class="card table-card" id="menu-item">
+            </div>           
         </div>
     
         <!-- newsletter -->
@@ -51,23 +53,15 @@ export function homePage() {
     
             <div class="container overflow-hidden text-center">
             </div>
-    
-            <!-- <div class="newstitle text-center">
-                <p>Hours & Location</p>
-            </div> -->
-    
+        
             <div class="row container mx-auto footer">
                 <div class="col-sm-6 mb-3 mb-sm-0">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title">Reserve Your Table</h5>
+                            <h5 class="card-title">Check our available dishes</h5>
                             <p class="card-text">Join us for an evening where every detail is considered — from the first course to the last.</p>
     
                             <!-- FORM FOR CONTACT BOOKING -->
-                            <div class="form-floating mb-3">
-                            <input type="text" class="form-control" id="floatingInput" placeholder="John Deo">
-                                <label for="floatingInput">Your name</label>
-                            </div>
     
                             <!-- for categories -->
                              <div class="options">
@@ -80,7 +74,7 @@ export function homePage() {
                              </div>
     
                             <!-- submit button -->
-                            <button class="btn btn-primary" id="book-now">Book Now</button>
+                            <button class="btn btn-primary" id="booking">Book Now</button>
                         </div>
                     </div>
                 </div>
@@ -108,12 +102,30 @@ export function homePage() {
                 </div>
             </div>
         </div>
+
     `
 
     document.querySelector('.main').innerHTML = html
+    
+    renderMenu()
+    selectOptions()
+
 }
 
-document.querySelector('.home')
-    .addEventListener('click', () => {
-        homePage()
+
+document.addEventListener('DOMContentLoaded', () => {
+    homePage()
+
+    const menuBtn = document.querySelector('#booking')
+    menuBtn.addEventListener('click', () => {
+
+        console.log('done')
+
     })
+    
+    document.querySelector('.home')
+        .addEventListener('click', () => {
+            homePage()
+        })
+
+})

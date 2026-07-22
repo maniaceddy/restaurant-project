@@ -1,8 +1,9 @@
 import { menuItems } from "./menu.js"
 import formatPrice from "../utils/formatPrice.js"
+import { showCategory } from "../pages/menu_page.js"
 
 
-function renderMenu() {
+export function renderMenu() {
     
     let headings = `
             <thead>
@@ -38,16 +39,18 @@ function renderMenu() {
         // menu button
     const menuBtn = `
                     <div class="menu-btn-wrapper">
-                        <a href="#" class="menu-button" id="view-menu">
+                        <a href="" class="menu-button" id="view-menu">
                             <span>View Full Menu</span>
                         </a>
                     </div>
     `
 
     document.querySelector('#menu-item').innerHTML = table + menuBtn
+    
+    document.querySelector('#view-menu')
+        .addEventListener('click', () => {
+                showCategory()
+        })
 
 }
 
-export default renderMenu()
-
-// console.log(menuItems) 
