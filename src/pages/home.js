@@ -9,48 +9,50 @@ export function homePage() {
 
     let html = ''
     html = `
-        <div class="container card text-center intro">
-            <div class="card-header">
-                Welcome to 𝒞hef 𝒟e 𝒫artie!
-            </div>
-            <div class="card-body">
-                <h5 class="card-title">𝒞hef 𝒟e 𝒫artie Restaurant</h5>
-                <p class="card-text text-left">
-                    At Chef de Partie, every dish is the work of a station chef who has mastered their craft. From the grill to the pastry counter, we bring together bold flavors and disciplined technique to create a dining experience that's both refined and unforgettable.
-                </p>
-                <a href="#menu-item" class="btn btn-primary">View Menu</a>
-            </div>
-        </div>
-    
-        <div class="our-story container">
-            <div class="card">
+        <div class="container-fluid">
+            <div class="container card text-center intro">
                 <div class="card-header">
-                    Our Story...
+                    Welcome to 𝒞hef 𝒟e 𝒫artie!
                 </div>
                 <div class="card-body">
-                    <figure>
-                    <blockquote class="blockquote">
-                        <p>
-                            Named after the kitchen brigade's station chefs — the backbone of every great kitchen — Chef de Partie was built on one idea: mastery comes from focus. Each dish on our menu reflects that same dedication, station by station, plate by plate.
-    Link: "Learn More About Us"
-                        </p>
-                    </blockquote>
-                    <figcaption class="blockquote-footer">
-                        Chef Jean-Paul<cite title="Source Title"> chefdepartie.net</cite>
-                    </figcaption>
-                    </figure>
+                    <h5 class="card-title">𝒞hef 𝒟e 𝒫artie Restaurant</h5>
+                    <p class="card-text text-left">
+                        At Chef de Partie, every dish is the work of a station chef who has mastered their craft. From the grill to the pastry counter, we bring together bold flavors and disciplined technique to create a dining experience that's both refined and unforgettable.
+                    </p>
+                    <a href="#menu-item" class="btn btn-primary">View Menu</a>
                 </div>
             </div>
-        </div>
-    
-        <div class="container">
-            <!-- table data -->  
-            <div class="card table-card" id="menu-item">
-            </div>           
+        
+            <div class="our-story container">
+                <div class="card">
+                    <div class="card-header">
+                        Our Story...
+                    </div>
+                    <div class="card-body">
+                        <figure>
+                        <blockquote class="blockquote">
+                            <p>
+                                Named after the kitchen brigade's station chefs — the backbone of every great kitchen — Chef de Partie was built on one idea: mastery comes from focus. Each dish on our menu reflects that same dedication, station by station, plate by plate.
+                                Link: "Learn More About Us"
+                            </p>
+                        </blockquote>
+                        <figcaption class="blockquote-footer">
+                            Chef Jean-Paul<cite title="Source Title"> chefdepartie.net</cite>
+                        </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="container">
+                <div class="card table-card table-responsive" id="menu-item">
+                    <!-- table data -->  
+                </div>           
+            </div>
         </div>
     
         <!-- newsletter -->
-        <div class="newsletter">
+        <div class="container newsletter">
     
             <div class="container overflow-hidden text-center">
             </div>

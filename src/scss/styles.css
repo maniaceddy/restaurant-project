@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+body, html {
+  overflow-x: hidden;
+}
+
 /* Container layout */
 .hero-section {
   display: flex;
@@ -262,4 +266,9 @@
 /* alert for confirming reservation */
 .hidden {
   display: none;
+}
+
+.contact-header {
+  height: 5rem;
+  width: 5rem;
 }
